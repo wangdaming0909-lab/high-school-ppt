@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "key": "blackboard_frame",
+      "file": "blackboard_frame.png",
+      "description": "黑板/课堂氛围边框装饰（请放入同目录同名文件后使用）"
+    },
+    {
+      "key": "experiment_generic",
+      "file": "experiment_generic.png",
+      "description": "通用实验/探究示意图占位（可替换为学科专用图）"
+    }
+  ]
+}
